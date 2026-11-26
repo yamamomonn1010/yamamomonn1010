@@ -7,7 +7,7 @@
 
 ## 制作物
 
-### manaba課題リマインダー Discord Bot｜制作中
+### manaba課題リマインダー Discord Bot｜完成
 
 大学の課題の見落としを減らすために、manabaから課題を取得し、Discordに通知するBotを制作しています。
 Pythonを使い、SQLiteでのデータ管理やDiscordとの連携に取り組んでいます。
